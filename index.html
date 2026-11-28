@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Outbreak Command</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="hud"></div><div id="msg"></div>
+<div id="qst"><div class="qh"><b id="qn"></b><span id="qp"></span></div><div id="qt"></div><div id="qd"></div></div>
+<div id="ros"></div><div id="zm"><button id="zi">+</button><button id="zo">&minus;</button><button id="hp">?</button></div>
+<div id="radio"><div id="ant"></div>
+<div class="top"><div id="lcd"><div id="l1"></div><div id="l2"></div></div>
+<div class="nav"><button id="cl">&#9664;</button><button id="cr">&#9654;</button></div><div id="knob"></div></div>
+<div id="qk"><button id="k1" data-key="1">Truck</button><button id="k2" data-key="2">Police</button><button id="k3" data-key="Space">All</button><button id="k4" data-key="F">Attack</button><button id="k5" data-key="G">Guard</button><button id="k6" data-key="E">Rescue</button><button id="k7" data-key="R">Retreat</button></div>
+<div id="tabs"><span class="tb">BACKUP</span><span class="tb">SQUAD</span><span class="tb">ORDERS</span><span class="tb">BUILD</span><span class="tb">RESCUE</span><button id="bm">Sound: ON</button><span id="mn">&#9662;</span></div>
+<div class="pg"><button id="bp" data-key="2">Call Police</button><button id="bs" data-key="1">Call Soldier</button></div>
+<div class="pg"><button id="bl" data-key="Space">Select all</button><button id="bd">Deselect</button><button id="ba">Fire</button><button id="bf">Form: Free</button><button id="bu">Ungroup</button></div>
+<div class="pg"><button id="bg" data-key="G">Guard</button><button id="bt" data-key="T">Patrol</button><button id="bk" data-key="F">Attack</button><button id="br" data-key="R">Retreat</button></div>
+<div class="pg build-page"><button id="bb">Shelter (3)</button><button id="b7">Upgrade base (5)</button><button id="b1" data-key="B">Barricade (1)</button><button id="b2">Wall (2)</button><button id="b4">Hospital (6)</button><button id="b5">Supply depot (4)</button><button id="b6">Watchtower (5)</button><button id="b8">Radio tower (4)</button><button id="b3">Remove</button></div>
+<div class="pg"><button id="bq" data-key="E">Rescue</button><button id="bn">Qty: 2</button><button id="bx">Cancel</button></div>
+</div>
+<div id="sb"></div>
+<div id="help"><div class="hc"><h2>How to play</h2>
+<h3>Touch or mouse</h3><ul><li><b>Tap a unit</b> to select it. Tap its tag on the left to jump to it.</li><li><b>Tap the map</b> to send selected units there.</li><li><b>Double-tap a civilian</b> to send two soldiers to rescue them.</li><li><b>Drag</b> to move the view. <b>Pinch</b>, mouse wheel or +/&minus; to zoom.</li><li class="kb">On a computer, <b>hold Shift and drag</b> to select several units.</li></ul>
+<h3>Quick bar (always on the radio)</h3><ul><li><b>Truck / Police</b>: call backup, then tap where it should go.</li><li><b>All</b>: select everyone. <b>Attack, Guard, Retreat</b> use your selection, or everyone if nothing is selected.</li><li><b>Rescue</b>: two free soldiers fetch the nearest civilian.</li></ul>
+<h3 class="kb">Keyboard</h3><div class="keys kb"><span><kbd>1</kbd> Truck</span><span><kbd>2</kbd> Police</span><span><kbd>Space</kbd> Select all</span><span><kbd>F</kbd> Attack</span><span><kbd>G</kbd> Guard</span><span><kbd>T</kbd> Patrol</span><span><kbd>E</kbd> Rescue</span><span><kbd>R</kbd> Retreat</span><span><kbd>B</kbd> Barricade</span><span><kbd>WASD</kbd> Move view</span><span><kbd>Esc</kbd> or right-click: cancel</span><span><kbd>M</kbd> Hide/show radio</span><span><kbd>H</kbd> This help</span></div>
+<button id="hx">Got it</button></div></div>
+<div id="end"><h1 id="et"></h1><div id="ed"></div><button id="er">Play again</button></div>
+<script src="script.js"></script></body></html>
